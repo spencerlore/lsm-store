@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lsm-store"
+version = "0.1.0"
+description = "A tiny embedded key-value store built as a log-structured merge tree."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Spencer Lore" }]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+lsm-store = "lsm_store.__main__:main"
+
+[tool.setuptools]
+packages = ["lsm_store"]
